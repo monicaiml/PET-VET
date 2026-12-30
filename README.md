@@ -1,4 +1,3 @@
-
 # PET-VET 🐾
 
 ## 📋 Descripción
@@ -11,7 +10,7 @@ El objetivo es desarrollar una aplicación que permita gestionar de forma organi
 
 ### Backend y base de datos
 
-- **Java:** desarrollo de la lógica de la aplicación.
+- **Java:** desarrollo de la lógica de la aplicación mediante programación orientada a objetos.
 - **PostgreSQL:** gestión de la base de datos.
 - **JDBC:** conexión entre Java y PostgreSQL.
 
@@ -33,40 +32,45 @@ El objetivo es desarrollar una aplicación que permita gestionar de forma organi
 PET-VET/
 ├── backend/       # Código fuente Java y biblioteca JDBC
 ├── database/      # Script SQL y diagrama entidad-relación
-├── docs/          # Documentación de diseño y diagramas UML
-└── frontend/      # Espacio reservado para el futuro frontend
+├── docs/          # Documentación del proyecto, diseño y diagramas UML
+└── frontend/      # Espacio reservado para el frontend
 ```
 
 ## ⚙️ Funcionalidades actuales
 
-El backend permite:
+El backend dispone de un menú de consola que permite realizar operaciones sobre los clientes almacenados en PostgreSQL:
 
-- Consultar registros.
-- Insertar nuevos registros.
-- Actualizar información existente.
-- Eliminar registros.
+- Consultar clientes.
+- Insertar nuevos clientes.
+- Actualizar el teléfono de un cliente.
+- Eliminar clientes.
 - Salir del programa desde el menú principal.
 
-## 🎨 Diseño de la aplicación
+Además, el proyecto cuenta con clases Java para representar clientes, veterinarios, animales, citas y facturas.
 
-El proyecto cuenta con documentación de diseño que incluye:
+## 📚 Documentación
 
-- Definición de la aplicación y sus vistas.
-- Identidad visual y guía de estilos.
-- Diseño de componentes con Figma.
-- Mockups originales de escritorio.
-- Propuestas de diseño generadas con Figma AI Agent.
-- Adaptaciones de las vistas a dispositivos móviles.
-- Ejercicios de estructuración y maquetación HTML/CSS.
+La carpeta `docs/` contiene documentación del proyecto organizada en dos apartados:
+
+- **Diseño:** identidad visual, componentes, maquetación, ejercicios de boxifying y mockups de las interfaces.
+- **UML:** diagramas de clases y documentación de las relaciones entre ellas.
+
+También incluye los siguientes documentos:
+
+- `01-idea.md`: idea y objetivo del proyecto.
+- `02-requisitos.md`: requisitos funcionales y no funcionales.
+- `03-basedatos.md`: diseño de la base de datos.
+- `04-modelodatos.md`: modelo de datos en Java.
+- `05-decisiones.md`: decisiones tomadas durante el desarrollo.
 
 ## 🚧 Estado del proyecto
 
-PET-VET se encuentra en desarrollo y evolución.
+PET-VET se encuentra en desarrollo.
 
-Actualmente cuenta con una base de datos PostgreSQL, un backend desarrollado en Java y documentación de diseño de la interfaz.
+Actualmente cuenta con una base de datos PostgreSQL, un backend desarrollado en Java, conexión mediante JDBC y documentación de diseño y análisis del proyecto.
 
 El siguiente paso será desarrollar el frontend con Vue 3 y Vite para avanzar hacia una aplicación web completa.
 
 ## 👩‍💻 Autora
 
-Proyecto personal.
+Proyecto personal 

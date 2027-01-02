@@ -8,15 +8,15 @@ layout: default
 
 **Actividad A9:**
 
-[Ver código fuente de la actividad A9 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a9)
+[Ver código fuente de la actividad A9 en GitHub](https://github.com/monicaiml/PET-VET-DIW-A9)
 
 **Repositorio de implementación A9:**
 
-[Ver código fuente de PET-VET-DIW-A9 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a9)
+[Ver código fuente de PET-VET-DIW-A9 en GitHub](https://github.com/monicaiml/PET-VET-DIW-A9)
 
 **Proyecto publicado A9:**
 
-[Ver PET-VET en GitHub Pages](https://monicaiml.github.io/PET-VET-DIW-A9/)
+[Ver PET-VET en GitHub Pages](https://monicaiml.github.io/PET-VET-DIW-A9)
 
 ## 1. Objetivo
 

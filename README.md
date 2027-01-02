@@ -51,7 +51,7 @@ Además, el proyecto cuenta con clases Java para representar clientes, veterinar
 
 ## 📚 Documentación
 
-La carpeta `docs/` contiene la documentación del proyecto, organizada en diferentes apartados:
+La carpeta `docs/` contiene la documentación del proyecto organizada en diferentes apartados:
 
 - **Diseño:** identidad visual, componentes, maquetación, ejercicios de boxifying y mockups de las interfaces.
 - **UML:** diagramas de clases y documentación de las relaciones entre ellas.
@@ -66,9 +66,9 @@ También incluye los siguientes documentos:
 
 ### Primera maquetación de la vista de detalle
 
-Como parte del diseño de PET-VET, he realizado una primera maquetación de la vista de detalle de cliente utilizando HTML5, CSS3 y un framework CSS propio.
+Como parte del diseño de PET-VET, he realizado una nueva maquetación de la vista de detalle de cliente utilizando HTML5, CSS3 y un framework CSS propio.
 
-Esta primera versión sirve como referencia visual para el futuro desarrollo de la interfaz de la aplicación.
+Esta versión me ha permitido seguir trabajando en la organización visual de la aplicación y servirá como referencia para el futuro desarrollo de la interfaz.
 
 - [Documentación de la maquetación](docs/diseno/maquetacion/Maquetacion-PET-VET.md)
 - [Código fuente de la maquetación](https://github.com/monicaiml/Maquetacion-framework-CSS)
@@ -80,10 +80,10 @@ PET-VET se encuentra en desarrollo.
 
 Actualmente cuenta con una base de datos PostgreSQL, un backend desarrollado en Java, conexión mediante JDBC y documentación de diseño y análisis del proyecto.
 
-También dispone de una primera maquetación de la vista de detalle de cliente, que servirá como referencia para el futuro desarrollo del frontend.
+También dispone de dos versiones de maquetación de la vista de detalle de cliente, que sirven como referencia visual para continuar desarrollando la interfaz.
 
 El siguiente paso será desarrollar el frontend con Vue 3 y Vite para avanzar hacia una aplicación web completa.
 
 ## 👩‍💻 Autora
 
-Proyecto personal desarrollado como parte de mi formación en Desarrollo de Aplicaciones Web (DAW).
+Proyecto personal 

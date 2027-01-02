@@ -1,25 +1,26 @@
 ---
 layout: default
 ---
-# A9. Maquetación de las vistas de la aplicación PET-VET
+
+# Maquetación de las vistas de la aplicación PET-VET
 
 ## 0. Enlaces del proyecto
 
-**Proyecto A9:**
+**Actividad A9:**
 
-[Ver código fuente del Actividad 9  en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a9)
+[Ver código fuente de la actividad A9 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a9)
 
-**Repositorio de implementación:**
+**Repositorio de implementación A9:**
 
 [Ver código fuente de PET-VET-DIW-A9 en GitHub](https://github.com/iesgrao-daw-2627/isamarlop2-ud2-s2-a9)
 
-**Proyecto publicado:**
+**Proyecto publicado A9:**
 
 [Ver PET-VET en GitHub Pages](https://monicaiml.github.io/PET-VET-DIW-A9/)
 
 ## 1. Objetivo
 
-En esta actividad he maquetado dos vistas de una aplicación de gestión veterinaria llamada PET-VET:
+En la actividad A9 he maquetado dos vistas de una aplicación de gestión veterinaria llamada PET-VET:
 
 - Listado de clientes.
 - Detalle de un cliente.
@@ -133,3 +134,79 @@ He mantenido una apariencia común en las dos vistas para que la aplicación ten
 He reutilizado la cabecera, la navegación, los colores y los estilos generales. También he adaptado la distribución de los elementos para que las vistas puedan utilizarse en móvil, tablet y escritorio.
 
 La vista de listado permite consultar los clientes, mientras que la vista de detalle muestra la información de un cliente concreto.
+
+---
+
+# 9. Nueva maquetación de la vista de detalle mediante un framework CSS (A3)
+
+## 9.1. Objetivo
+
+En la actividad A3 de Diseño de Interfaces Web he realizado una nueva maquetación de la vista de detalle de cliente de PET-VET, utilizando el framework CSS que desarrollé anteriormente.
+
+El objetivo ha sido aplicar mi propio sistema de cuadrícula de 12 columnas para organizar los elementos de la página y mantener una estructura clara.
+
+Esta versión sirve como referencia visual para continuar desarrollando la interfaz de PET-VET.
+
+## 9.2. Tecnologías y herramientas utilizadas
+
+Para realizar esta maquetación he utilizado:
+
+- **HTML5:** para estructurar el contenido de la vista.
+- **CSS3:** para aplicar los estilos.
+- **Framework CSS propio:** para organizar los elementos mediante una cuadrícula de 12 columnas.
+- **Flexbox:** para distribuir y alinear los elementos dentro de las filas.
+
+## 9.3. Sistema de cuadrícula de 12 columnas
+
+He utilizado el sistema de cuadrícula de mi framework CSS, desarrollado en la actividad A1.
+
+La clase `.row` permite crear filas utilizando Flexbox y las clases `.col-1` hasta `.col-12` permiten controlar el espacio que ocupa cada elemento.
+
+Por ejemplo:
+
+- `.col-2`: ocupa 2 de las 12 columnas (16,66 %).
+- `.col-6`: ocupa la mitad del ancho (50 %).
+- `.col-12`: ocupa las 12 columnas (100 %).
+
+He utilizado estas clases para organizar el menú lateral y el contenido principal de la vista.
+
+## 9.4. Organización de los estilos
+
+He separado los estilos del framework de los estilos específicos de la página:
+
+- `framework.css`: contiene el sistema de cuadrícula y los estilos generales del framework.
+- `main.css`: contiene los estilos propios de la vista de detalle de cliente.
+
+He enlazado primero `framework.css` y después `main.css`, para poder aplicar los estilos específicos de la página cuando sea necesario.
+
+También he utilizado la metodología BEM para organizar los nombres de las clases CSS y mantener el código más fácil de entender.
+
+## 9.5. Comprobación de la maquetación
+
+He utilizado el Checker Button para comprobar cómo están distribuidos los elementos de la página.
+
+Al activarlo, aparecen contornos rojos que permiten visualizar los límites de los diferentes elementos y revisar la estructura de la maquetación.
+
+**Checker OFF:**
+
+<img src="https://raw.githubusercontent.com/monicaiml/Desarrollo-De-Interfaces-Web/main/docs/ud2/S3/Actividades/img/07-Checker-OFF.png" alt="Vista de detalle de cliente con Checker desactivado en A3" width="800">
+
+**Checker ON:**
+
+<img src="https://raw.githubusercontent.com/monicaiml/Desarrollo-De-Interfaces-Web/main/docs/ud2/S3/Actividades/img/08-Checker-ON.png" alt="Vista de detalle de cliente con Checker activado en A3" width="800">
+
+## 9.6. Enlaces de la maquetación A3
+
+**Repositorio de implementación:**
+
+[Ver código fuente de la maquetación A3 en GitHub](https://github.com/monicaiml/Maquetacion-framework-CSS)
+
+**Proyecto publicado:**
+
+[Ver maquetación A3 en GitHub Pages](https://monicaiml.github.io/Maquetacion-framework-CSS/)
+
+## 9.7. Relación con el desarrollo de PET-VET
+
+Esta nueva maquetación me ha permitido seguir trabajando en la interfaz visual de PET-VET y aplicar los conocimientos adquiridos al desarrollar mi propio framework CSS.
+
+La maquetación todavía no forma parte del frontend definitivo de la aplicación. Más adelante podré utilizarla como referencia para desarrollar los componentes y las vistas mediante Vue 3 y Vite.

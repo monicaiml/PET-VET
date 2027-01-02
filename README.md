@@ -70,7 +70,7 @@ Como parte del diseño de PET-VET, he realizado una primera maquetación de la v
 
 Esta primera versión sirve como referencia visual para el futuro desarrollo de la interfaz de la aplicación.
 
-- [Documentación de la maquetación](docs/diseno/maquetacion/maquetacion-vista-detalle-cliente.md)
+- [Documentación de la maquetación](docs/diseno/maquetacion.md)
 - [Código fuente de la maquetación](https://github.com/monicaiml/Maquetacion-framework-CSS)
 - [Ver vista publicada en GitHub Pages](https://monicaiml.github.io/Maquetacion-framework-CSS/)
 
